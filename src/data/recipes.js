@@ -85,18 +85,6 @@ const recipes = [
     description: "Tasty noodles cooked with crunchy vegetables and sauce."
   },
   {
-    id: 8,
-    name: "Chicken Biryani",
-    category: "Non-veg",
-    type: "Lunch",
-    time: 50,
-    difficulty: "Hard",
-    rating: 4.9,
-    image: "https://images.unsplash.com/photo-1563379091339-03246963d96c?w=700",
-    ingredients: ["Chicken", "Rice", "Onion", "Spices"],
-    description: "Aromatic rice cooked with chicken and traditional spices."
-  },
-  {
     id: 9,
     name: "Pancakes",
     category: "Veg",
